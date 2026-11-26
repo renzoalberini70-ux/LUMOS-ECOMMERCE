@@ -1,0 +1,198 @@
+{
+  "_nota": "⚠️ PRECIOS PLACEHOLDER: la marca no publica precios. Todos los valores de 'precio' son estimaciones realistas en ARS para la demo y DEBEN reemplazarse por los reales. 'precioOferta' = precio con 15% OFF (redondeado). Talles y colores también son a confirmar con la dueña.",
+  "products": [
+    {
+      "id": "conjunto-alma",
+      "nombre": "Conjunto Alma",
+      "categoria": "indumentaria",
+      "descripcion": "Musculosa amplia + pantalón palazzo en lino crudo con bordado dorado. Fresco, liviano y con ese brillo justo para tus noches de verano.",
+      "precio": 98000,
+      "precioOferta": 83300,
+      "talles": ["S", "M", "L"],
+      "colores": [{ "nombre": "Crudo", "hex": "#EFE8DA" }],
+      "imagenes": ["conjunto-alma-bordado-1", "conjunto-alma-bordado-2", "conjunto-alma-bordado-3"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "top-nina",
+      "nombre": "Top Nina",
+      "categoria": "indumentaria",
+      "descripcion": "Top halter de satén con cuello cascada y espalda descubierta. Marfil, fluido y protagonista: lo usás con un palazzo negro y listo.",
+      "precio": 42000,
+      "precioOferta": 35700,
+      "talles": ["S", "M", "L"],
+      "colores": [{ "nombre": "Marfil", "hex": "#F3EEDF" }],
+      "imagenes": ["top-nina-saten-marfil-1", "top-nina-saten-marfil-2", "top-nina-saten-marfil-3"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "emma-top",
+      "nombre": "Emma Top drapeado",
+      "categoria": "indumentaria",
+      "descripcion": "Top asimétrico de morley acanalado con drapeado en el hombro y lazo largo que cae por delante. Se adapta al cuerpo y queda increíble con sastrero.",
+      "precio": 36000,
+      "precioOferta": 30600,
+      "talles": ["Talle único"],
+      "colores": [
+        { "nombre": "Crema", "hex": "#E9DCC4", "imagenes": ["emma-top-crema-1", "emma-top-crema-2", "emma-top-crema-3"] },
+        { "nombre": "Chocolate", "hex": "#4A2A24", "imagenes": ["emma-top-chocolate-1", "emma-top-chocolate-2"] }
+      ],
+      "imagenes": ["emma-top-crema-1", "emma-top-chocolate-1", "emma-top-crema-2", "emma-top-chocolate-2", "emma-top-crema-3"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "pantalon-vera",
+      "nombre": "Pantalón Vera",
+      "categoria": "indumentaria",
+      "descripcion": "Sastrero de tiro alto con pinzas y pierna amplia, en tono arena. El básico elegante que combina con todo.",
+      "precio": 52000,
+      "precioOferta": 44200,
+      "talles": ["36", "38", "40", "42", "44"],
+      "colores": [{ "nombre": "Arena", "hex": "#CFC6B8" }],
+      "imagenes": ["pantalon-vera-sastrero-1", "emma-top-crema-3"]
+    },
+    {
+      "id": "aros-drip",
+      "nombre": "Aros Drip",
+      "categoria": "accesorios",
+      "subcategoria": "aros",
+      "descripcion": "Aros escultóricos efecto metal derretido. Dorados, brillantes y súper statement.",
+      "precio": 19000,
+      "precioOferta": 16150,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Dorado", "hex": "#C9A24A" }],
+      "imagenes": ["aros-drip-dorados-1"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "aros-gota",
+      "nombre": "Aros Gota",
+      "categoria": "accesorios",
+      "subcategoria": "aros",
+      "descripcion": "Tres gotas doradas encadenadas, abombadas y livianas. Para usar todos los días (y no sacártelos nunca).",
+      "precio": 17000,
+      "precioOferta": 14450,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Dorado", "hex": "#C9A24A" }],
+      "imagenes": ["aros-gota-dorados-1"]
+    },
+    {
+      "id": "aros-petalo",
+      "nombre": "Aros Pétalo",
+      "categoria": "accesorios",
+      "subcategoria": "aros",
+      "descripcion": "Par asimétrico: un pétalo esculpido y una argolla orgánica. Dorados, modernos, distintos.",
+      "precio": 18000,
+      "precioOferta": 15300,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Dorado", "hex": "#C9A24A" }],
+      "imagenes": ["aros-petalo-dorados-1"]
+    },
+    {
+      "id": "aros-maxi-discos",
+      "nombre": "Aros Maxi Discos",
+      "categoria": "accesorios",
+      "subcategoria": "aros",
+      "descripcion": "Maxi discos ondulados con terminación espejada. El accesorio que hace el look solito.",
+      "precio": 21000,
+      "precioOferta": 17850,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Dorado", "hex": "#C9A24A" }],
+      "imagenes": ["aros-maxi-discos-ondulados-1"],
+      "badge": "SALE"
+    },
+    {
+      "id": "anteojos-aviador-carey",
+      "nombre": "Anteojos Aviador Carey",
+      "categoria": "accesorios",
+      "subcategoria": "anteojos",
+      "descripcion": "Aviador de acetato carey con frente geométrico y lentes oscuros. Vibe vintage total.",
+      "precio": 29000,
+      "precioOferta": 24650,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Carey", "hex": "#6B3F1E" }],
+      "imagenes": ["anteojos-aviador-carey-1", "anteojos-trio-pileta"]
+    },
+    {
+      "id": "anteojos-cat-eye-ambar",
+      "nombre": "Anteojos Cat-eye Ámbar",
+      "categoria": "accesorios",
+      "subcategoria": "anteojos",
+      "descripcion": "Cat-eye finito en ámbar translúcido con lentes al tono. Los más pedidos del verano.",
+      "precio": 27000,
+      "precioOferta": 22950,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Ámbar", "hex": "#D98A2B" }],
+      "imagenes": ["anteojos-cat-eye-ambar-1", "anteojos-trio-pileta"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "anteojos-rectangular-negro",
+      "nombre": "Anteojos Rectangular Negro",
+      "categoria": "accesorios",
+      "subcategoria": "anteojos",
+      "descripcion": "Rectangulares negros con patillas anchas y detalle dorado. Clásicos que nunca fallan.",
+      "precio": 29000,
+      "precioOferta": 24650,
+      "talles": ["Talle único"],
+      "colores": [{ "nombre": "Negro", "hex": "#111111" }],
+      "imagenes": ["anteojos-rectangular-negro-1", "anteojos-trio-pileta"],
+      "badge": "SALE"
+    },
+    {
+      "id": "bikini-paloma",
+      "nombre": "Bikini Paloma",
+      "categoria": "bikinis",
+      "descripcion": "Triángulo con textura arrugada y ribete crema acanalado, lazos para atar a tu medida. Tu nueva bikini favoritaaa.",
+      "precio": 38000,
+      "precioOferta": 32300,
+      "talles": ["S", "M", "L"],
+      "colores": [
+        { "nombre": "Choco", "hex": "#4A2418", "imagenes": ["bikini-paloma-choco-1", "bikini-paloma-choco-2"] },
+        { "nombre": "Pistacho", "hex": "#C5CFA0" }
+      ],
+      "imagenes": ["bikini-paloma-choco-1", "bikini-paloma-choco-2"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "bikini-mia",
+      "nombre": "Bikini Mía",
+      "categoria": "bikinis",
+      "descripcion": "Triángulo de crochet a rayas beige y crema, con forrería y terminales metálicos. Golden days mood.",
+      "precio": 40000,
+      "precioOferta": 34000,
+      "talles": ["S", "M", "L"],
+      "colores": [{ "nombre": "Rayas beige y crema", "hex": "#B89A7A" }],
+      "imagenes": ["bikini-mia-crochet-rayas-1", "bikini-mia-crochet-rayas-2", "bikini-mia-crochet-rayas-3", "bikini-mia-crochet-rayas-4"],
+      "badge": "NEW IN"
+    },
+    {
+      "id": "bikini-lola",
+      "nombre": "Bikini Lola",
+      "categoria": "bikinis",
+      "descripcion": "Triángulo negro con textura frunce tipo volados y lazos finitos. Simple, sexy, infalible.",
+      "precio": 36000,
+      "precioOferta": 30600,
+      "talles": ["S", "M", "L"],
+      "colores": [{ "nombre": "Negro", "hex": "#111111" }],
+      "imagenes": ["bikini-lola-negra-frunce-1", "bikini-lola-negra-frunce-2"],
+      "badge": "SALE"
+    },
+    {
+      "id": "bikini-cielo",
+      "nombre": "Bikini Cielo",
+      "categoria": "bikinis",
+      "descripcion": "Triángulo regulable chocolate con lunares celestes. Nuevo modelitooo para tu verano 🌊",
+      "precio": 38000,
+      "precioOferta": 32300,
+      "talles": ["S", "M", "L"],
+      "colores": [{ "nombre": "Choco lunares celestes", "hex": "#3B2A22", "acento": "#5BC0DE" }],
+      "imagenes": ["bikini-cielo-lunares-1", "bikini-cielo-lunares-2", "bikini-cielo-lunares-3"],
+      "badge": "NEW IN"
+    }
+  ],
+  "editorial": {
+    "prendasProtagonistas": "prendas-protagonistas",
+    "leopardos": "leopardos-bordo"
+  }
+}

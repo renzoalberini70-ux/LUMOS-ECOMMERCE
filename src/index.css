@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 110px;
+  }
+  body {
+    @apply bg-ivory font-sans text-choco antialiased;
+    font-stretch: 100%;
+  }
+  ::selection {
+    background: #3b2a22;
+    color: #f7f3ee;
+  }
+  :focus-visible {
+    outline: 2px solid #b8935a;
+    outline-offset: 3px;
+  }
+  img {
+    -webkit-user-drag: none;
+  }
+}
+
+@layer components {
+  /* Display ultra-bold extendida (Archivo 125% ancho) */
+  .font-display {
+    font-family: 'Archivo', system-ui, sans-serif;
+    font-stretch: 125%;
+    font-variation-settings: 'wdth' 125;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+  }
+  .font-wide {
+    font-stretch: 112%;
+    font-variation-settings: 'wdth' 112;
+  }
+  .eyebrow {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-[0.28em];
+  }
+  .btn-pill {
+    @apply inline-flex items-center justify-center gap-3 rounded-full bg-cream px-7 py-4 text-[13px] font-bold uppercase tracking-[0.16em] text-ink transition duration-300 hover:bg-white;
+    font-stretch: 112%;
+  }
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-3 rounded-full bg-choco px-7 py-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-ivory transition duration-300 hover:bg-ink disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s ease;
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .text-shadow-soft {
+    text-shadow: 0 1px 24px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* Línea ondulada: se dibuja con stroke-dashoffset */
+.wavy-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+@keyframes wavy-loop {
+  0% { stroke-dashoffset: 1; }
+  40% { stroke-dashoffset: 0; }
+  68% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -1; }
+}
+.wavy-loop {
+  animation: wavy-loop 6.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.animate-spin-slow { animation: spin-slow 9s linear infinite; }
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Línea ondulada: flota en loop después de dibujarse */
+@keyframes wave-float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -8px, 0) rotate(-1.2deg); }
+}
+.wave-float {
+  animation: wave-float 6s ease-in-out 3s infinite;
+}
+
+/* Brillo dorado que pasa sobre los aros */
+@keyframes shine {
+  0% { transform: translate3d(-130%, 0, 0) skewX(-12deg); }
+  55%, 100% { transform: translate3d(130%, 0, 0) skewX(-12deg); }
+}
+.animate-shine {
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 233, 180, 0.55) 48%, rgba(255, 255, 255, 0.7) 50%, rgba(255, 233, 180, 0.4) 53%, transparent 70%);
+  mix-blend-mode: soft-light;
+  animation: shine 5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.group:hover .animate-shine {
+  animation-duration: 1.6s;
+}
+
+/* Indicador de scroll del hero */
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
+.scroll-cue {
+  animation: scroll-cue 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Marquee de la barra de anuncio */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .scroll-cue,
+  .wave-float,
+  .animate-shine,
+  .wavy-loop,
+  .animate-spin-slow {
+    animation: none;
+  }
+  .wavy-path {
+    stroke-dashoffset: 0;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Destellos */
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.4) rotate(0deg); }
+  50% { opacity: 0.9; transform: scale(1) rotate(90deg); }
+}
+.twinkle {
+  opacity: 0;
+  animation: twinkle 4.2s ease-in-out infinite;
+}
+.animate-marquee-slow {
+  animation: marquee 55s linear infinite;
+}
+/* El anuncio de arriba se pausa al pasar el mouse */
+.marquee-hover:hover .animate-marquee {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .twinkle { animation: none; opacity: 0.5; }
+  .animate-marquee-slow { animation: none; }
+}
